@@ -1,0 +1,22 @@
+# Python bytecode and related files
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Model checkpoint files
+*.pt
+*.pth
+
+# Dataset folder (too large for GitHub)
+data/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Virtual environment folders
+venv/
+env/
+.venv/

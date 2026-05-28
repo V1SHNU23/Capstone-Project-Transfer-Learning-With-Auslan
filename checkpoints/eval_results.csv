@@ -1,0 +1,6 @@
+experiment,weights_path,top1_acc,precision,recall,f1
+Exp1,checkpoints/experiment1_best_model.pt,0.145000,0.128095,0.145000,0.120603
+Exp1,checkpoints/experiment1_best_model.pt,0.145000,0.128095,0.145000,0.120603
+Exp2,checkpoints/experiment2_best_model.pt,0.570000,0.525833,0.570000,0.516762
+Exp3,checkpoints/experiment3_best_model.pt,0.160000,0.114941,0.160000,0.118078
+Exp4,checkpoints/experiment4_best_model.pt,0.045000,0.016454,0.045000,0.021711

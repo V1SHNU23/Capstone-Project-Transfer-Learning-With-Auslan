@@ -1,0 +1,5 @@
+experiment,top1_acc,top5_acc
+Exp1,0.145,0.41
+Exp2,0.57,0.895
+Exp3,0.16,0.435
+Exp4,0.045,0.175

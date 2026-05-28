@@ -1,0 +1,7 @@
+torch==2.6.0+cu124
+numpy
+pandas
+matplotlib
+opencv-python
+scikit-learn
+tqdm
